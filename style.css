@@ -1,0 +1,16 @@
+body {
+    background-color:white;
+    margin: 0cm;
+}
+header {
+    background-color: aquamarine;
+    text-align: center;
+}
+section {
+    background-color: bisque;
+    text-align: center;
+}
+footer {
+    background-color: beige;
+    text-align: center;
+}
